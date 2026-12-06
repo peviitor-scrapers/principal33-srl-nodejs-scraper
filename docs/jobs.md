@@ -10,11 +10,11 @@
 | Location | JUD. BRAŞOV, MUN. BRAŞOV, BLD. GĂRII, NR.13A, CLĂDIREA NINE, ET.3 |
 | Website | [https://www.principal33.com](https://www.principal33.com) |
 | Careers | [https://www.principal33.com/careers](https://www.principal33.com/careers) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-05T14:53:27.223Z_
+_Generated: 2026-12-06T14:52:24.898Z_
 
 ### Subject Matter Expert (SME) with Knowledge in Grundversorgung process in Germany
 
