@@ -10,11 +10,11 @@
 | Location | JUD. BRAŞOV, MUN. BRAŞOV, BLD. GĂRII, NR.13A, CLĂDIREA NINE, ET.3 |
 | Website | [https://www.principal33.com](https://www.principal33.com) |
 | Careers | [https://www.principal33.com/careers](https://www.principal33.com/careers) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (9)
+## Current Job Listings (8)
 
-_Generated: 2026-12-17T12:03:48.588Z_
+_Generated: 2026-12-18T11:45:44.052Z_
 
 ### Technical Delivery Lead
 
@@ -56,13 +56,6 @@ _Generated: 2026-12-17T12:03:48.588Z_
 ### Data Cleansing Consultant
 
 - **URL:** [https://www.principal33.com/job-offers/?personio_job_id=2867368](https://www.principal33.com/job-offers/?personio_job_id=2867368)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Status:** scraped
-
-### DevOps Engineer
-
-- **URL:** [https://www.principal33.com/job-offers/?personio_job_id=2916336](https://www.principal33.com/job-offers/?personio_job_id=2916336)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Status:** scraped
