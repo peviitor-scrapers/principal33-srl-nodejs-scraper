@@ -10,11 +10,11 @@
 | Location | JUD. BRAŞOV, MUN. BRAŞOV, BLD. GĂRII, NR.13A, CLĂDIREA NINE, ET.3 |
 | Website | [https://www.principal33.com](https://www.principal33.com) |
 | Careers | [https://www.principal33.com/careers](https://www.principal33.com/careers) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-18T11:45:44.052Z_
+_Generated: 2026-12-19T11:13:52.105Z_
 
 ### Technical Delivery Lead
 
